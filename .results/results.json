@@ -1,0 +1,118 @@
+{
+  "test_case_results": [
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_1",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML image element with alt attribute value as \"prime video\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_2",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML main heading element with text content as \"Action Movies\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_3",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML image element with src as given prime video image URL",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_4",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of at least four HTML image elements with alt attribute value as \"thumbnail\" and src as the value of the key \"thumbnailUrl\" of the movie item with categoryId as \"ACTION\" in the \"moviesList\" provided",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_5",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of an HTML main heading element with text content as \"Comedy Movies\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_6",
+      "evaluation_result": "CORRECT",
+      "title": "When the next arrow button is clicked in Action Movies Slider, the page should consist of the next HTML image element with alt attribute value as \"thumbnail\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_7",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of at least four HTML image elements with alt attribute value as \"thumbnail\" and src as the value of the key \"thumbnailUrl\" of the movie item with categoryId as \"COMEDY\" in the \"moviesList\" provided",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_8",
+      "evaluation_result": "CORRECT",
+      "title": "Page should consist of at least two Slider components from react-slick",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_9",
+      "evaluation_result": "CORRECT",
+      "title": "When the next arrow button is clicked in Action Movies Slider, the page should consist of the next HTML image element with src as the value of the key \"thumbnailUrl\" of the movie item with categoryId as \"ACTION\" in the \"moviesList\" provided",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_10",
+      "evaluation_result": "CORRECT",
+      "title": "When the previous arrow button is clicked in Action Movies Slider, the page should consist of the previous HTML image element with alt attribute value as \"thumbnail\" and src as the value of the key \"thumbnailUrl\" of the movie item with categoryId as \"ACTION\" in the \"moviesList\" provided",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_11",
+      "evaluation_result": "CORRECT",
+      "title": "When the next arrow button is clicked in Comedy Movies Slider, the page should consist of the next HTML image element with alt attribute value as \"thumbnail\" and src as the value of the key \"thumbnailUrl\" of the movie item with categoryId as \"ACTION\" in the \"moviesList\" provided",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_12",
+      "evaluation_result": "CORRECT",
+      "title": "When the previous arrow button is clicked in Comedy Movies Slider, the page should consist of the next HTML image element with alt attribute value as \"thumbnail\" and src as the value of the key \"thumbnailUrl\" of the movie item with categoryId as \"ACTION\" in the \"moviesList\" provided",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_13",
+      "evaluation_result": "CORRECT",
+      "title": "When a thumbnail is clicked from Action Movies List, then the page should consist of Popup from reactjs-popup",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_14",
+      "evaluation_result": "CORRECT",
+      "title": "When a thumbnail is clicked from Action Movies List, then the page should consist of the HTML button element with data-testid attribute value as \"closeButton\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_15",
+      "evaluation_result": "CORRECT",
+      "title": "JS code implementation for MovieItem Component should use \"IoMdClose\" from the react-icons package",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_16",
+      "evaluation_result": "CORRECT",
+      "title": "When a thumbnail is clicked from Comedy Movies List, then the page should consist of Popup from reactjs-popup",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_17",
+      "evaluation_result": "CORRECT",
+      "title": "When a thumbnail is clicked from Comedy Movies List, then the page should consist of the HTML button element with data-testid attribute value as \"closeButton\"",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_18",
+      "evaluation_result": "CORRECT",
+      "title": "When the close button is clicked inside the popup, then the page should not consist of Popup from reactjs-popup",
+      "errorMessages": []
+    },
+    {
+      "test_case_id": "RJSCPXF8BS_TEST_19",
+      "evaluation_result": "CORRECT",
+      "title": "When any thumbnail in the moviesList is clicked, then the page should consist of ReactPlayer component from react-player",
+      "errorMessages": []
+    }
+  ]
+}

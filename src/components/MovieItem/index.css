@@ -1,0 +1,14 @@
+.movie-item {
+  padding-right: 30px;
+}
+
+.thumbnail-button {
+  background-color: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.thumbnail-image {
+  width: 220px;
+  border-radius: 8px;
+}
